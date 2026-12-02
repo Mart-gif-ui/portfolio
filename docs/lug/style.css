@@ -3,3 +3,9 @@
 .process p,.contact>div>p{font-size:16px}.contact form label,.contact legend{font-size:14px}.header nav{font-size:14px}@media(max-width:600px){.header nav{font-size:13px}.hero-text{font-size:16px}.contact form label,.contact legend{font-size:13px}}
 
 @media(max-width:600px){.hero h1{font-size:clamp(38px,12.5vw,53px)}}
+
+/* Keep the meadow visible on the right, with a quiet reading area on the left. */
+.hero{background:radial-gradient(ellipse at 82% 25%,#71805a66,transparent 48%),linear-gradient(150deg,#13271e 0%,#314b31 67%,#536b3c 100%)}
+.hero::after{background:linear-gradient(90deg,#0b201be8 0%,#0b201bc4 28%,#0b201b55 52%,transparent 77%),linear-gradient(0deg,#091c1a66,transparent 24%,transparent 85%,#0c201833)}
+.hero[data-time=day]::after{background:linear-gradient(90deg,#143024de 0%,#143024b3 28%,#14302433 55%,transparent 80%),linear-gradient(0deg,#10291a66,transparent 28%)}
+@media(max-width:600px){.hero::after{background:linear-gradient(180deg,#0b201ba6 0%,#0b201b99 37%,#0b201b33 65%,#0b201b44 100%)}}
