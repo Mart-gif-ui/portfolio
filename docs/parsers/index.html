@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10251c"><meta name="description" content="Парсеры ReverseMice: примеры сбора публикаций Хабра, новостей Lenta.ru и истории курсов Банка России. Готовые Excel-файлы, предпросмотр и исходники.">
+<title>ReverseMice — парсеры и автоматизация</title><link rel="stylesheet" href="../shared/base.css"><link rel="stylesheet" href="style.css?v=parsers1"></head>
+<body><a class="skip" href="#cases">К примерам</a>
+<header class="page-header"><a class="brand" href="../">ReverseMice<span>Марат / разработчик</span></a><nav aria-label="Меню страницы"><a href="#cases">Примеры</a><a href="../">Всё портфолио</a></nav></header>
+<main>
+<section class="hero"><div class="hero-copy"><p class="eyebrow">ПАРСЕРЫ И АВТОМАТИЗАЦИЯ НА PYTHON</p>
+<h1>Сбор данных.<br><em>Порядок в таблицах.</em></h1>
+<p>Собрать нужное с сайта, убрать повторы и подготовить понятный отчёт. Три примера, в которых результат можно посмотреть и скачать.</p>
+<div class="hero-actions"><a class="button light" href="#cases">Посмотреть примеры</a><a class="button ghost" href="files/ReverseMice_Parsers_Source.zip" download>Скачать исходники</a></div>
+<div class="source-line">Хабр · Lenta.ru · Банк России</div></div>
+<div class="report-window" aria-label="Сводка демонстрационных выгрузок"><div class="window-bar"><span class="file-badge">XLSX</span><span>Примеры результатов</span></div><div class="window-inner"><h2>Данные собраны.</h2><p>Сохранённые выгрузки от 20 ноября 2026</p>
+<div class="report-line"><strong>Хабр</strong><b>30</b><span>статей</span></div><div class="report-line"><strong>Lenta.ru</strong><b>30</b><span>новостей</span></div><div class="report-line"><strong>Банк России</strong><b>36</b><span>записей</span></div>
+<div class="report-total"><span>Три отчёта с данными и сводками</span><strong>Excel</strong></div></div></div></section>
+<section class="section" id="cases"><div class="section-title"><h2>От источника<br>до готового файла.</h2><p>Каждый пример решает свою задачу. Откройте таблицу в браузере или скачайте Excel с данными и оформленной сводкой.</p></div><div class="cases"><article class="case" id="case-habr">
+ <div class="case-source"><span class="source-logo">Хабр</span><span class="case-label">ПУБЛИКАЦИИ И ТЕМЫ</span></div>
+ <h3>Мониторинг публикаций</h3><p>Сбор публикаций из RSS, поиск по ключевым словам, удаление дублей и сводка по темам.</p>
+ <div class="chips"><span>Фильтры по теме</span><span>История выгрузок</span><span>Сводка в Excel</span></div>
+ <div class="case-count">30 записей · пример от 20.11.2026</div>
+ <div class="case-actions"><a class="button" href="files/habr.xlsx" download>Скачать Excel</a><a href="#preview" data-preview="habr">Предпросмотр</a></div>
+</article>
+<article class="case" id="case-lenta">
+ <div class="case-source"><span class="source-logo">Lenta.ru</span><span class="case-label">НОВОСТИ И РУБРИКИ</span></div>
+ <h3>Сбор и обогащение новостей</h3><p>RSS дополняется метаданными HTML: автором и разделом. Если отдельная страница недоступна, новость остаётся в отчёте.</p>
+ <div class="chips"><span>RSS и HTML</span><span>Фильтр по рубрике</span><span>Статусы обработки</span></div>
+ <div class="case-count">30 записей · пример от 20.11.2026</div>
+ <div class="case-actions"><a class="button" href="files/lenta.xlsx" download>Скачать Excel</a><a href="#preview" data-preview="lenta">Предпросмотр</a></div>
+</article>
+<article class="case" id="case-cbr">
+ <div class="case-source"><span class="source-logo">Банк России</span><span class="case-label">ВАЛЮТЫ И ОТЧЁТЫ</span></div>
+ <h3>История курсов в Excel</h3><p>Загрузка официальных XML-данных, выбор периода и валют. Курс пересчитывается за одну единицу с учётом номинала.</p>
+ <div class="chips"><span>USD · EUR · CNY</span><span>Учёт номинала</span><span>График в Excel</span></div>
+ <div class="case-count">36 записей · пример от 20.11.2026</div>
+ <div class="case-actions"><a class="button" href="files/cbr.xlsx" download>Скачать Excel</a><a href="#preview" data-preview="cbr">Предпросмотр</a></div>
+</article></div></section>
+<section class="section preview-section" id="preview"><div class="section-title"><h2 id="preview-title" tabindex="-1">Посмотрите результат.</h2><p>Это сохранённый срез данных. Поиск и фильтры меняют только предпросмотр; скачивается полный исходный Excel-пример.</p></div>
+<div class="preview-shell"><div class="preview-top"><div><h3 id="preview-name">Хабр</h3><p id="preview-meta">Срез от 20.11.2026 · 30 записей в файле</p></div>
+<div class="project-tabs" id="project-tabs" role="group" aria-label="Выбрать пример"><button type="button" data-project="habr" aria-pressed="true">Хабр</button><button type="button" data-project="lenta" aria-pressed="false">Lenta.ru</button><button type="button" data-project="cbr" aria-pressed="false">Банк России</button></div></div>
+<div class="filters"><label>Поиск по примеру<input id="data-search" type="search" placeholder="Название, автор, дата…" autocomplete="off"></label><label><span id="filter-label">Тема</span><select id="data-filter" aria-label="Фильтр по выбранному примеру"><option value="">Все</option></select></label><button type="button" class="reset" id="reset-filters">Сбросить фильтры</button></div>
+<div class="table-scroll" role="region" aria-label="Данные выбранного примера" tabindex="0"><table class="data-table"><caption>Предпросмотр готовой выгрузки</caption><thead id="data-head"></thead><tbody id="data-body"></tbody></table></div>
+<div class="table-bottom"><p id="table-count" role="status" aria-live="polite"></p><button type="button" id="show-more">Показать все</button></div>
+<p class="preview-note" id="preview-note"></p><div class="preview-links"><a class="button" id="active-download" href="files/habr.xlsx" download="habr.xlsx">Скачать полный Excel</a><a id="image-preview" href="files/habr.preview.png" target="_blank" rel="noopener">Как выглядит файл в Excel</a></div></div>
+<noscript><p>Для интерактивной таблицы включите JavaScript. Excel-файлы и исходники можно скачать по кнопкам выше.</p></noscript></section>
+<section class="finish"><div><h2>Нужен похожий сбор данных?</h2><p>Для обсуждения задачи подготовьте ссылку на источник, список нужных полей, объём и желаемый формат выгрузки. Примеры кода с инструкцией запуска под Windows доступны в одном архиве.</p></div><a class="button" href="files/ReverseMice_Parsers_Source.zip" download>Забрать код и инструкцию</a></section>
+</main><footer class="footer"><span>Марат / ReverseMice · демонстрационные проекты</span><a href="../">Другие работы</a><span>Данные от 20.11.2026 · без обновления на странице</span></footer><script type="module" src="app.js?v=parsers1"></script></body></html>
