@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Telegram-боты ReverseMice. SLOT для записи клиентов, FORMA для магазина и FOCUS для задач и напоминаний. Рабочие сценарии и демо в Telegram.">
+  <meta name="theme-color" content="#121915">
+  <title>Telegram-боты — ReverseMice</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержимому</a>
+  <header class="header wrap">
+    <a class="brand" href="../">ReverseMice <span>/ Марат</span></a>
+    <a class="back" href="../">Всё портфолио</a>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="page-title">
+      <p class="eyebrow">Python · aiogram · SQLite</p>
+      <h1 id="page-title">Telegram-боты<br><em>для повседневных дел.</em></h1>
+      <div class="hero-bottom">
+        <p>Запись клиентов, магазин и личный планировщик. Посмотрите рабочие сценарии и попробуйте демо в Telegram.</p>
+        <nav class="project-nav" aria-label="Выбрать проект">
+          <a href="#slot">SLOT</a><a href="#forma">FORMA</a><a href="#focus">FOCUS</a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="project wrap" id="slot" aria-labelledby="slot-title">
+      <div class="project-copy">
+        <p class="eyebrow">Запись на услуги</p>
+        <h2 id="slot-title">SLOT</h2>
+        <p class="lead">Свободное время —<br>в несколько нажатий.</p>
+        <p>Клиент выбирает услугу, день и интервал. Бот собирает контакт, подтверждает запись и позволяет её отменить.</p>
+        <ul class="features">
+          <li>Календарь с доступными интервалами</li>
+          <li>Подтверждение и список своих записей</li>
+          <li>Расписание и уведомления для администратора</li>
+        </ul>
+        <a class="telegram" href="https://t.me/ReverseMiceSlotBot" target="_blank" rel="noopener noreferrer">Открыть SLOT в Telegram</a>
+        <p class="handle">@ReverseMiceSlotBot</p>
+        <p class="scenario">Проверенный сценарий<br><strong>Услуга · дата · время · подтверждение · отмена</strong></p>
+      </div>
+      <figure class="screenshot">
+        <a href="./assets/slot-booking.jpg" target="_blank" rel="noopener" aria-label="Увеличить скриншот подтверждения записи SLOT">
+          <img src="./assets/slot-booking.jpg" width="730" height="670" alt="SLOT в Telegram. Проверка данных и подтверждённая запись на стрижку 12 декабря в 12:00.">
+        </a>
+        <figcaption>Подтверждение записи с вымышленными именем и контактом. Нажмите на снимок, чтобы увеличить.</figcaption>
+      </figure>
+    </section>
+
+    <section class="project wrap" id="forma" aria-labelledby="forma-title">
+      <div class="project-copy">
+        <p class="eyebrow">Магазин в Telegram</p>
+        <h2 id="forma-title">FORMA</h2>
+        <p class="lead">От первого выбора<br>до готового заказа.</p>
+        <p>Каталог предметов интерьера с поиском и категориями. Покупатель собирает корзину, выбирает способ получения и оформляет демозаказ.</p>
+        <ul class="features">
+          <li>Каталог, карточки и поиск товаров</li>
+          <li>Корзина с количеством и итоговой суммой</li>
+          <li>История заказов, статусы и отмена</li>
+        </ul>
+        <a class="telegram" href="https://t.me/ReverseMiceFormaBot" target="_blank" rel="noopener noreferrer">Открыть FORMA в Telegram</a>
+        <p class="handle">@ReverseMiceFormaBot</p>
+        <p class="scenario">Проверенный сценарий<br><strong>Товар · корзина · демозаказ · история · отмена</strong></p>
+      </div>
+      <div class="gallery" aria-label="Скриншоты магазина FORMA">
+        <figure class="screenshot">
+          <a href="./assets/forma-catalog.jpg" target="_blank" rel="noopener" aria-label="Увеличить скриншот каталога FORMA"><img src="./assets/forma-catalog.jpg" width="730" height="835" loading="lazy" alt="Каталог FORMA с креслом ARC, столом STONE и светильниками HALO. Открыта карточка кресла с кнопкой добавления в корзину."></a>
+          <figcaption>Каталог и карточка товара.</figcaption>
+        </figure>
+        <figure class="screenshot">
+          <a href="./assets/forma-order.jpg" target="_blank" rel="noopener" aria-label="Увеличить скриншот заказа FORMA"><img src="./assets/forma-order.jpg" width="730" height="735" loading="lazy" alt="Подтверждение и сохранение демонстрационного заказа FORMA на кресло ARC за 42 900 рублей."></a>
+          <figcaption>Подтверждение и сохранение демозаказа.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="project wrap" id="focus" aria-labelledby="focus-title">
+      <div class="project-copy">
+        <p class="eyebrow">Личный планировщик</p>
+        <h2 id="focus-title">FOCUS</h2>
+        <p class="lead">Задача сохранена.<br>Напоминание придёт вовремя.</p>
+        <p>Добавьте дело, выберите приоритет и назначьте время. Бот пришлёт напоминание, поможет перенести задачу и покажет статистику.</p>
+        <ul class="features">
+          <li>Приоритеты и свой часовой пояс</li>
+          <li>Напоминания и перенос на 10 минут</li>
+          <li>Выполненные задачи, архив и статистика</li>
+        </ul>
+        <a class="telegram" href="https://t.me/ReverseMiceFocusBot" target="_blank" rel="noopener noreferrer">Открыть FOCUS в Telegram</a>
+        <p class="handle">@ReverseMiceFocusBot</p>
+        <p class="scenario">Проверенный сценарий<br><strong>Задача · приоритет · напоминание · выполнение</strong></p>
+      </div>
+      <div class="gallery" aria-label="Скриншоты планировщика FOCUS">
+        <figure class="screenshot">
+          <a href="./assets/focus-tasks.jpg" target="_blank" rel="noopener" aria-label="Увеличить скриншот задачи FOCUS"><img src="./assets/focus-tasks.jpg" width="730" height="735" loading="lazy" alt="FOCUS сохраняет задачу «Подготовить портфолио» с высоким приоритетом и напоминанием в UTC+3."></a>
+          <figcaption>Сохранение задачи и список активных дел.</figcaption>
+        </figure>
+        <figure class="screenshot">
+          <a href="./assets/focus-reminder.jpg" target="_blank" rel="noopener" aria-label="Увеличить скриншот напоминания FOCUS"><img src="./assets/focus-reminder.jpg" width="730" height="735" loading="lazy" alt="Доставленное в Telegram напоминание FOCUS о задаче «Подготовить портфолио»."></a>
+          <figcaption>Напоминание, доставленное в Telegram.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <aside class="demo-note wrap" aria-labelledby="demo-title">
+      <h2 id="demo-title">Попробуйте демо</h2>
+      <p>Откройте нужного бота и нажмите «Запустить». В SLOT и FORMA используйте вымышленные данные. Записи, товары и заказы демонстрационные.</p>
+      <p>Боты отвечают, пока включено их окружение. Напоминания FOCUS требуют работающего процесса. Скриншоты сняты в Telegram Web 11 декабря 2026 года.</p>
+    </aside>
+  </main>
+  <footer class="footer wrap"><span>Марат / ReverseMice</span><a href="../">Вернуться в портфолио</a></footer>
+</body>
+</html>
